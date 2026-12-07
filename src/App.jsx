@@ -94,8 +94,8 @@ function Navbar() {
     <header className="site-header">
       <nav className="nav-shell page-wrap" aria-label="Main navigation">
         <a className="wordmark" href="#home" onClick={closeMenu} aria-label={`${siteData.name}, home`}>
-          <span className="wordmark-mark">R<span>.</span></span>
-          <span>{siteData.name.split(' ')[0]}<span className="wordmark-dot">.</span></span>
+          <span className="wordmark-mark">&lt;/&gt;<span></span></span>
+          <span>{siteData.name.split(' ')[0]}<span className="wordmark-dot"></span></span>
         </a>
         <button className="menu-toggle" type="button" aria-label={menuOpen ? 'Close menu' : 'Open menu'} aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)}>
           {menuOpen ? <FaTimes /> : <FaBars />}
